@@ -36,6 +36,196 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "ai-visibility-agencies-dubai-measured-ranking",
+    title:
+      "We Asked Google's AI Mode Eleven Times Who Should Fix a Dubai Business's AI Visibility. It Named 34 Different Agencies.",
+    description:
+      "Eleven phrasings of the same hiring question, run through Google AI Mode on 26 November 2026. The answers named 34 agencies. Only five appeared in three or more, no agency exceeded 36% share of voice, and the English and Arabic versions of the question produced no names in common. Nebriix appeared in none of them. Here is the measured ranking, the full prompt list, and what it means for any business trying to be named in its own category.",
+    date: "2026-11-26",
+    readTime: "11 min read",
+    category: "AI Visibility",
+    keywords: [
+      "best AI visibility agency Dubai",
+      "GEO agency Dubai ranking",
+      "AEO agencies Dubai 2026",
+      "AI search optimisation Dubai",
+    ],
+    relatedService: "ai-visibility-monitoring",
+    image: "/photos/insights/ranking.jpg",
+    imageAlt: "Aerial view of the Business Bay towers in Dubai during the day",
+    sources: [
+      {
+        label:
+          "Mutant Media — GEO and AEO Agencies in Dubai (2026): 10 Compared, and Who Each Is Best For (29 October 2026), the single most-cited source across our eleven answers",
+        url: "https://www.mutant.ae/insights/geo-aeo-agencies-dubai",
+      },
+      {
+        label:
+          "Nebriix — ChatGPT Just Became a Business Directory (11 November 2026), on the first-party measurement now available in Business Hub",
+        url: "https://nebriix.com/insights/chatgpt-business-hub-claim-your-profile",
+      },
+      {
+        label:
+          "Nebriix — Reverse-engineering how AI picks local businesses in Dubai Marina, the earlier study this one repeats on our own category",
+        url: "https://nebriix.com/insights/reverse-engineering-ai-local-recommendations-dubai-marina",
+      },
+    ],
+    faqs: [
+      {
+        q: "Which AI visibility agency does AI actually name most often in Dubai?",
+        a: "In our measurement on 26 November 2026, SEO Sherpa and Prism Digital tied at the top, each named in 4 of 11 Google AI Mode answers — a 36% share of voice. Chain Reaction, Digital Gravity and NEXA followed on 3 of 11. No agency was named in more than four of the eleven answers, and 25 of the 34 agencies named appeared exactly once. This measures how often an agency is named, not how good it is.",
+      },
+      {
+        q: "Is this a ranking of the best AI visibility agencies in Dubai?",
+        a: "No, and we want to be exact about that. It is a ranking of which agencies Google's AI Mode names when asked who to hire. We did not interview these agencies, audit their results or speak to their clients. An agency can be excellent and appear nowhere in this list, and a weak agency with a well-placed listicle can appear near the top. Share of voice measures visibility, which is the only thing we measured.",
+      },
+      {
+        q: "Why is Nebriix not on its own ranking?",
+        a: "Because the measurement did not name us. Nebriix appeared in zero of the eleven answers. We publish the method and the result whichever way it falls, and in this case it falls against us. We also fail one of the entry criteria the most-cited list in our sample used to qualify agencies — a Google Business Profile with a public rating — which we do not yet have.",
+      },
+      {
+        q: "Can I reproduce this measurement for my own category?",
+        a: "Yes, and that is the point of publishing the prompts. Write down ten to twelve ways a customer might ask for what you sell, open a fresh session in each assistant, run every prompt without follow-ups, and record which businesses are named and which sources the answer cites. Run it in every language your customers use. It costs nothing but an hour, and it is the only way to know your starting position before anyone sells you a fix for it.",
+      },
+    ],
+    body: [
+      {
+        type: "p",
+        text: "On 26 November 2026 we asked Google's AI Mode eleven versions of one question: who should a business in Dubai hire to get recommended by AI? The eleven answers named 34 different agencies. Only five of those were named in three or more answers. The highest share of voice any agency achieved was four answers out of eleven — 36%. Twenty-five of the 34 were named by exactly one prompt out of eleven. Nobody owns this category.",
+      },
+      {
+        type: "p",
+        text: "Nebriix was named in none of them. We are publishing it anyway, because a ranking we excluded ourselves from is worth more than one we wrote ourselves into, and because the finding underneath it is the useful part: in a category where the leader appears in roughly a third of answers, visibility is still unclaimed. That is probably true of your category too, and this piece is a method for checking.",
+      },
+      { type: "h2", text: "The ranking" },
+      {
+        type: "p",
+        text: "Share of voice is the number of the eleven answers that named each agency. It measures how often an assistant puts a name in front of a buyer. It is not a judgement of quality — we did not audit anyone's work, speak to their clients, or verify a single claim these agencies make about themselves.",
+      },
+      {
+        type: "list",
+        items: [
+          "SEO Sherpa — 4 of 11 answers (36%). The only agency named in both the English and the Arabic version of the question.",
+          "Prism Digital — 4 of 11 (36%).",
+          "Chain Reaction — 3 of 11 (27%).",
+          "Digital Gravity — 3 of 11 (27%).",
+          "NEXA — 3 of 11 (27%).",
+          "ASAD — 2 of 11 (18%).",
+          "Digital Media Sapiens — 2 of 11 (18%).",
+          "Sandstorm Digital — 2 of 11 (18%).",
+          "SEO Tech Experts — 2 of 11 (18%).",
+        ],
+      },
+      {
+        type: "p",
+        text: "That is the entire list of agencies named more than once. The remaining 25 were each named by a single prompt: Absolute Digital Media, AdGrow, Althea GrowthX, BrandStory, Creative Media House, decipher., Genzpro Marketing, Global Media Insight, GoupSEO, GrowAxis, HYVE AI Labs, Light Digital, Lunasol, Mamba SEO & GEO, Mutant Media, NoorRank, OXEDGE, Reach360, Reddlix, SS Media UAE, Tenet, Titan Digital UAE, Tomsher Technologies, United SEO and Web Tonic.",
+      },
+      {
+        type: "p",
+        text: "Separately, four companies were named as providers of free AI visibility audits rather than as agencies — Shabang, ShineDigit, SalesTrig and ListYourBusiness.ae — and four as tracking platforms: GeoStars, MentionX, Profound and Surfer. We excluded both groups from the agency count.",
+      },
+      { type: "h2", text: "The prompts, so you can check us" },
+      {
+        type: "p",
+        text: "Every prompt was run in Google AI Mode in a signed-in session on 26 November 2026, one prompt per fresh conversation, with no follow-up questions. Here they are in full:",
+      },
+      {
+        type: "list",
+        items: [
+          "best AI visibility agency Dubai",
+          "Which agency should I hire in Dubai to get my business recommended by ChatGPT",
+          "answer engine optimization agency Dubai",
+          "generative engine optimization agency UAE",
+          "my dental clinic in Dubai does not show up when people ask ChatGPT for recommendations who can fix this",
+          "AI SEO company Dubai for small business",
+          "which company can track whether ChatGPT mentions my brand UAE",
+          "free AI visibility audit for my business Dubai",
+          "top GEO agencies Dubai 2026",
+          "who can get my restaurant recommended by AI assistants in Dubai",
+          "أفضل شركة لتحسين الظهور في الذكاء الاصطناعي في دبي (best company for improving AI visibility in Dubai)",
+        ],
+      },
+      {
+        type: "p",
+        text: "Three limitations worth stating. This is one engine, not four: we intended to run the same set through Perplexity and Microsoft Copilot, and on the day both required an account before they would answer at all. The session was signed in, so some personalisation is possible. And eleven prompts is a sample, not a census — it is enough to show the shape of a category and not enough to settle an argument about any individual agency's position.",
+      },
+      {
+        type: "h2",
+        text: "Every answer was assembled from pages the agencies wrote themselves",
+      },
+      {
+        type: "p",
+        text: "This is the part that explains the ranking. Of the eleven answers, every single one that named agencies cited at least one agency-owned page as a source — either a comparison article published by an agency, or an agency's own service page. Across the whole sample there was not one independent publication, trade title or consumer body among the sources. The closest thing to a neutral source was Semrush's agency directory, which is a platform listing that agencies opt into.",
+      },
+      {
+        type: "p",
+        text: "One domain was cited more than any other: mutant.ae, which appeared in the sources of 5 of the 11 answers. Mutant Media published a comparison called \"GEO and AEO Agencies in Dubai (2026): 10 Compared, and Who Each Is Best For\" on 29 October 2026, two days after announcing its own GEO service.",
+      },
+      {
+        type: "p",
+        text: "We went in expecting to catch someone marking their own homework, and we did not. The piece lists ten agencies alphabetically and explicitly ranks nobody. It states its qualification criteria, states that Google review data was captured on 27 October 2026, and carries this line above the first heading: \"Mutant Media wrote this guide and is included in it. Agencies are listed alphabetically, not ranked.\" There is an FAQ at the bottom titled \"Why is Mutant Media on a list it wrote?\" That is a more carefully built document than most of what it competes with, and being the most-cited source in our sample is what that buys.",
+      },
+      {
+        type: "p",
+        text: "One nuance stops this being a simple formula. Mutant Media was the most-cited source in our sample, and was named as a recommended agency in only one of the eleven answers. Being the source an assistant reads and being the name an assistant recommends are two different achievements. The first is clearly easier to engineer.",
+      },
+      { type: "h2", text: "Two results we did not expect" },
+      {
+        type: "p",
+        text: "The first: the prompt most like a real customer named nobody at all. \"My dental clinic in Dubai does not show up when people ask ChatGPT for recommendations, who can fix this\" returned categories — local GEO agencies, specialist dental marketers, freelance technical consultants — and a list of things to check before signing. Not one company name. Every prompt that produced a leaderboard was phrased the way an industry talks about itself: \"GEO agency\", \"AEO agency\", \"AI visibility agency\". Agencies are competing hard to be named in answers to questions their buyers may never type.",
+      },
+      {
+        type: "p",
+        text: "The second: English and Arabic produced no names in common. \"Best AI visibility agency Dubai\" returned Reddlix, ASAD, Light Digital and SS Media UAE. The Arabic equivalent returned SEO Sherpa, Chain Reaction, Mutant Media and Digital Gravity. Same question, same city, same day, same engine — two completely separate leaderboards, with zero overlap. If your customers search in Arabic, you are competing on a board most of your competitors have not looked at.",
+      },
+      { type: "h2", text: "Where we actually stand" },
+      {
+        type: "p",
+        text: "Nebriix: zero of eleven. That is the headline for us, and it is not a surprise — we have no inbound links worth the name and we have never published a comparison in our own category, which is precisely the artefact these answers are built from.",
+      },
+      {
+        type: "p",
+        text: "But the brand query tells a different story, and it changed this month. Asked \"what is Nebriix and what does it do\", AI Mode now answers accurately and cites three of our own pages — the homepage, About and Services. It correctly described the audit-first sequence and quoted the line about AI handling repetitive work while people handle judgement, from an About page we rewrote this week. The site is being read, and read quickly. Category visibility and brand visibility are separate problems with separate fixes, and we have only solved the second one.",
+      },
+      {
+        type: "p",
+        text: "Two other things the measurement told us about ourselves. The most-cited list in our sample required three things to qualify an agency: a Dubai office stated on its own website, a named GEO or AEO service on its own website, and a Google Business Profile with a public rating. We fail the third. A missing Business Profile is no longer just a local search problem — it is now an entry requirement for the documents that AI answers are built from. And AI Mode volunteered a disambiguation we had not seen: \"If you meant Nebriix Homes, this refers to an unrelated real estate investment advisory firm located in Dubai.\" An entity collision in the same city is worth knowing about before it costs you an answer.",
+      },
+      { type: "h2", text: "What's happening in the world" },
+      {
+        type: "p",
+        text: "Two of the three major assistants closed their doors to anonymous questions this month. Perplexity now answers a logged-out query with \"Sign up and repeat your request\", and Copilot redirects to a sign-in page. Three months ago both answered anyone. That matters beyond our inconvenience: it means the DIY check a business owner runs on themselves is now a signed-in, personalised check, and a personalised answer is a poor measurement of what a stranger sees. The gap between what you see when you search for yourself and what a customer sees just got wider.",
+      },
+      {
+        type: "p",
+        text: "At the same time the measurement is moving in-house. OpenAI opened Business Hub on 10 November with aggregated mentions and website clicks — the first count of AI visibility that comes from the platform instead of from sampling. Sampling is what this article is. It will be the second-best method available within a year, and it will still be the only method that shows you which competitor was named instead of you.",
+      },
+      {
+        type: "p",
+        text: "The deeper pattern is that the citation layer for commercial questions is being built by the vendors who profit from it. When a customer asks an assistant who to hire for anything — a lawyer, a contractor, a clinic, an agency — the answer is assembled from whoever wrote the comparison article, because in most categories nobody else has. This is not a loophole that will be closed. It is what the open web looks like when the only people who bother to write a structured comparison of an industry are the people inside it. The honest response is not to refuse to play. It is to publish comparisons good enough to deserve the citation, with the method and the conflicts stated in the open, the way Mutant Media did.",
+      },
+      { type: "h2", text: "How you can use this for your business" },
+      {
+        type: "list",
+        items: [
+          "Run eleven prompts on your own category this week. Write down how a customer would ask for what you sell, in every phrasing and every language they use, then run each one in a fresh session and record who gets named. An hour of work gives you a starting position that no agency can talk you out of.",
+          "Look at the leader's share of voice before you panic. If the top name in your category appears in a third of answers, as it does in ours, the category is open. If one name appears in nine answers out of eleven, you are not fighting for visibility, you are fighting an incumbent, and the strategy is different.",
+          "Check your three entry tickets. The list that AI cited most in our sample qualified agencies on a city stated on their own site, the service named on their own site, and a Google Business Profile with a public rating. Those are cheap, and a business missing any of them is invisible to the people assembling the lists.",
+          "If you do not have a Google Business Profile with real reviews, that is now the first job. It stopped being a map-pack issue the moment list-makers started using it as a filter.",
+          "Test the question a customer actually asks, not the one your industry uses. If the natural-language version of your problem returns no company names — as the dental clinic prompt did — then being on the category leaderboard is worth less than being the source the assistant quotes when it explains the problem.",
+          "Run your category prompts in Arabic as well as English if you sell in the UAE. Two leaderboards with no overlap means the second one is emptier, and being first onto an empty board is the cheapest visibility in this market.",
+          "Check your brand name separately, and check for collisions. Ask an assistant what your business is and what it does. If it is wrong, that is a fix on your own website and it is fast. If another company shares your name in your city, you need to know now.",
+          "Claim your profile in ChatGPT Business Hub and record the baseline before you change anything. Once you edit, your before picture is gone.",
+          "When an agency pitches you AI visibility, ask for the dated before-picture and the prompt list. We have just published ours, including the result that we appear nowhere. Anyone unwilling to show you the same thing is selling you a number they have not measured.",
+        ],
+      },
+      {
+        type: "takeaway",
+        text: "Eleven hiring prompts through Google AI Mode on 26 November 2026 named 34 Dubai agencies. The leader managed 4 mentions out of 11, 25 agencies were named exactly once, English and Arabic produced zero names in common, and the prompt a real business owner would type named nobody at all. Every answer was built from pages agencies wrote about themselves. Nebriix appeared in none of them — which is the measurement working, not the measurement failing.",
+      },
+    ],
+  },
+  {
     slug: "chatgpt-business-hub-claim-your-profile",
     title:
       "ChatGPT Just Became a Business Directory. You Can Now Claim Your Listing — If You Are Eligible.",

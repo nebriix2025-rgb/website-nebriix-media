@@ -34,6 +34,7 @@ None are Unsplash+ / Premium.
 | `insights/marina.jpg` | [unsplash.com/photos/Vm1L3yVjLK8](https://unsplash.com/photos/Vm1L3yVjLK8) | A boat in the water in front of a city at night (cropped to 3:2) |
 | `insights/broken.jpg` | [unsplash.com/photos/w-8AwlGUR44](https://unsplash.com/photos/w-8AwlGUR44) | A closed shop on a dark, wet street at night (cropped to 3:2) |
 | `insights/chatgpt-hub.jpg` | [unsplash.com/photos/2oGwk-qFAhE](https://unsplash.com/photos/2oGwk-qFAhE) | Two smiling cafe workers stand behind a counter (resampled, cropped to 3:2) |
+| `insights/ranking.jpg` | [unsplash.com/photos/cxtmm36ItkQ](https://unsplash.com/photos/an-aerial-view-of-a-city-with-tall-buildings-cxtmm36ItkQ) | Aerial view of the Business Bay towers in Dubai by day (resized to 3:2) |
 
 All are graded per theme via `.photo-plate` in
 `globals.css`, and resized/recompressed from the originals.
