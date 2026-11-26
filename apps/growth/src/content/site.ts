@@ -1107,26 +1107,28 @@ export const industries = [
 /* ------------------------------------------------------------------ about */
 
 export const about = {
-  headline: "We are not another social media agency.",
+  headline: "We work on whether you get recommended.",
   story: [
     "We started by doing what most agencies do: offering to post on Instagram for local businesses. It did not work. Nobody cared about posts. They cared about clients.",
-    'So we changed the pitch. Instead of "we will manage your Instagram," we said "here is how many clients you are losing and here is how we fix it."',
+    'So we changed the question. Instead of "what should we publish for you," we asked "when somebody asks Google or ChatGPT for a business like yours, does your name come up?" For almost everyone we checked, it did not.',
     "We audit every business before we pitch. We show them their Google ranking, their competitors, their review count, the search volume for their service in their city, and the revenue they are leaving on the table. Then we build a system to capture it.",
-    "We are not a big agency. We are a small team that uses AI-powered workflows to deliver at scale. AI handles the repetitive work — research, scheduling, analytics. Humans handle the strategy, creative decisions, and client relationships.",
+    "The work runs in a fixed order, because the order is what makes it work. Get found: the listings, reviews, structured data and third-party citations that decide whether you are named at all. Get chosen: the page, the proof and the systems that answer when someone does arrive. Get built: the content and software, when what you need does not exist yet.",
+    "That last part is why you will see video, social and development on our services list. We do them, and we do them well — but as the third step, in service of the first two. We are not a social media agency. We are the firm that works out why you are invisible, and then builds whatever closes that gap.",
+    "We are not a big agency. We are a small team that uses AI-assisted workflows to deliver at scale. The research, monitoring and repetitive production are automated; strategy, judgement and anything a client reads is done by a person.",
     "We work with local service businesses. If your business depends on local clients finding you, we can help.",
   ],
   values: [
     {
       title: "We show our work",
-      body: "Every client gets a monthly report with real numbers.",
+      body: "Every client gets a monthly report with real numbers, including the months where the numbers did not move.",
     },
     {
       title: "We do not sell vanity metrics",
-      body: "Followers do not pay rent. Leads do.",
+      body: "Followers do not pay rent. Being named when someone asks does.",
     },
     {
-      title: "We eat our own cooking",
-      body: "Everything we recommend to clients, we do for ourselves.",
+      title: "We run our own method on ourselves",
+      body: "The monthly prompt set we sell, we run on Nebriix. We publish what it finds, including when the answer is that nobody names us either.",
     },
     {
       title: "No long contracts",

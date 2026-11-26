@@ -10,7 +10,7 @@ import { PillLink } from "@/components/ui/pill-link";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "We are not another social media agency. We audit every business before we pitch, show them the revenue they are losing, then build the system to capture it.",
+    "Get found, get chosen, get built — in that order. We audit every business before we pitch, show them the revenue they are losing, then build the system to capture it.",
   alternates: { canonical: `${site.url}/about` },
 };
 
@@ -18,7 +18,7 @@ export default function AboutPage() {
   return (
     <>
       <PageHeader
-        title="Not Another Social Media Agency"
+        title="We Work on Whether You Get Recommended"
         description={keyPhrases.leads}
         image="/photos/about.jpg"
       />
