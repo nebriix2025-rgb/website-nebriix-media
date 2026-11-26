@@ -132,11 +132,11 @@ export function SiteHeader() {
           <Image
             src="/nebriix-logo.png"
             alt={site.name}
-            width={110}
-            height={47}
+            width={160}
+            height={68}
             loading="eager"
             fetchPriority="high"
-            className="logo-mark h-8 w-auto"
+            className="logo-mark h-10 w-auto"
           />
         </Link>
 

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useActionState } from "react";
 import { AlertCircle, CheckCircle2, Search } from "lucide-react";
 
@@ -28,7 +29,6 @@ export function VisibilityCheck() {
 
   return (
     <section className="relative overflow-hidden border-y border-border py-24 sm:py-32">
-
       <div className="relative mx-auto max-w-3xl px-5 text-center sm:px-8">
         <BlurFade>
           <Search className="mx-auto size-8 text-primary" />
@@ -36,9 +36,9 @@ export function VisibilityCheck() {
             Does AI recommend your business?
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-muted-foreground">
-            Tell us your business and city. We will run the actual queries across
-            ChatGPT, Google AI and Perplexity, and send you the results — including
-            who gets recommended instead of you.
+            Tell us your business and city. We will run the actual queries
+            across ChatGPT, Google AI and Perplexity, and send you the results —
+            including who gets recommended instead of you.
           </p>
         </BlurFade>
 
@@ -106,7 +106,15 @@ export function VisibilityCheck() {
               </Button>
 
               <p className="text-center text-xs text-muted-foreground">
-                Free. No commitment. We reply within 24 hours.
+                Free. No commitment. We reply within 24 hours. By submitting you
+                agree to our{" "}
+                <Link
+                  href="/privacy"
+                  className="underline underline-offset-4 hover:text-foreground"
+                >
+                  privacy policy
+                </Link>
+                .
               </p>
             </form>
           )}

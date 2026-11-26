@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useActionState } from "react";
 import { AlertCircle, CheckCircle2, ArrowUpRight } from "lucide-react";
 
@@ -124,7 +125,15 @@ export function AuditForm() {
         </Button>
 
         <p className="text-center text-xs text-muted-foreground">
-          Free. No commitment. We respond within 24 hours.
+          Free. No commitment. We respond within 24 hours. By submitting you
+          agree to our{" "}
+          <Link
+            href="/privacy"
+            className="underline underline-offset-4 hover:text-foreground"
+          >
+            privacy policy
+          </Link>
+          .
         </p>
       </div>
     </form>

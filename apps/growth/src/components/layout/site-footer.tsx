@@ -39,9 +39,9 @@ export function SiteFooter() {
             <Image
               src="/nebriix-logo.png"
               alt={site.name}
-              width={110}
-              height={47}
-              className="logo-mark h-9 w-auto"
+              width={160}
+              height={68}
+              className="logo-mark h-11 w-auto"
             />
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-muted-foreground">
               {site.tagline}
@@ -124,6 +124,12 @@ export function SiteFooter() {
             </Link>
             <Link href="/contact" className="py-2 transition-colors hover:text-primary">
               Contact
+            </Link>
+            <Link href="/privacy" className="py-2 transition-colors hover:text-primary">
+              Privacy
+            </Link>
+            <Link href="/terms" className="py-2 transition-colors hover:text-primary">
+              Terms
             </Link>
           </div>
         </div>

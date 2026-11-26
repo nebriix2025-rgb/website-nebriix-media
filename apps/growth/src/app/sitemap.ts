@@ -14,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${site.url}/free-tools`, priority: 0.8 },
     { url: `${site.url}/about`, priority: 0.6 },
     { url: `${site.url}/contact`, priority: 0.6 },
+    { url: `${site.url}/privacy`, priority: 0.3 },
+    { url: `${site.url}/terms`, priority: 0.3 },
     ...services.map((service) => ({
       url: `${site.url}/services/${service.slug}`,
       priority: 0.8,

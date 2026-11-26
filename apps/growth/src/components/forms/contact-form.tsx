@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useActionState } from "react";
 import { AlertCircle, CheckCircle2, Send } from "lucide-react";
 
@@ -89,6 +90,17 @@ export function ContactForm() {
         {pending ? "Sending…" : "Send message"}
         <Send className="size-4" />
       </Button>
+
+      <p className="text-xs leading-relaxed text-muted-foreground">
+        By submitting you agree to our{" "}
+        <Link
+          href="/privacy"
+          className="underline underline-offset-4 hover:text-foreground"
+        >
+          privacy policy
+        </Link>
+        .
+      </p>
     </form>
   );
 }
