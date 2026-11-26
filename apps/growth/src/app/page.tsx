@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 
-
 import { finalCta } from "@/content/site";
 import { Hero } from "@/components/sections/hero";
 import { AiAnswerSection } from "@/components/sections/ai-answer-section";
@@ -8,6 +7,7 @@ import { Problem } from "@/components/sections/problem";
 import { InvisibleBand } from "@/components/sections/invisible-band";
 import { ServiceCards } from "@/components/sections/service-cards";
 import { AuditProof } from "@/components/sections/audit-proof";
+import { Promises } from "@/components/sections/promises";
 import { AuditReportMock } from "@/components/sections/audit-report-mock";
 import { HowItWorks } from "@/components/sections/how-it-works";
 import { BeforeAfter } from "@/components/sections/before-after";
@@ -39,10 +39,9 @@ export default function HomePage() {
               title="What we do."
               description="Visibility, conversion and the software behind it. One outcome: more clients calling, booking, and paying."
             />
-            <PillLink
-              href="/services" variant="ghost"
-            >
-              All services</PillLink>
+            <PillLink href="/services" variant="ghost">
+              All services
+            </PillLink>
           </div>
 
           <div className="mt-14">
@@ -52,6 +51,7 @@ export default function HomePage() {
       </section>
 
       <AuditProof />
+      <Promises />
       <AuditReportMock />
       <BeforeAfter />
       <HowItWorks />
@@ -69,10 +69,7 @@ export default function HomePage() {
               {finalCta.sub}
             </p>
             <div className="mt-10 flex justify-center">
-              <PillLink
-                href="/free-audit"
-              >
-                {finalCta.cta}</PillLink>
+              <PillLink href="/free-audit">{finalCta.cta}</PillLink>
             </div>
           </BlurFade>
         </div>

@@ -48,6 +48,7 @@ export const nav = [
   { label: "Insights", href: "/insights" },
   { label: "Free Tools", href: "/free-tools" },
   { label: "About", href: "/about" },
+  { label: "FAQ", href: "/faq" },
   { label: "Contact", href: "/contact" },
 ] as const;
 

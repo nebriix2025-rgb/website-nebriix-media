@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${site.url}/insights`, priority: 0.8 },
     { url: `${site.url}/free-tools`, priority: 0.8 },
     { url: `${site.url}/about`, priority: 0.6 },
+    { url: `${site.url}/faq`, priority: 0.7 },
     { url: `${site.url}/contact`, priority: 0.6 },
     { url: `${site.url}/privacy`, priority: 0.3 },
     { url: `${site.url}/terms`, priority: 0.3 },
